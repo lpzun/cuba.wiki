@@ -13,7 +13,7 @@ Assuming you have downloaded [CUBA](https://github.com/lpzun/cuba), then
 >    make
 
 ## Contribute
-[Peizun Liu](https://github.com/lpzun) and [Thomas Wahl] (http://www.ccs.neu.edu/home/wahl/) are the main contributors. Peizun Liu is the main developer. 
+[Peizun Liu](https://github.com/lpzun) and [Thomas Wahl](http://www.ccs.neu.edu/home/wahl/) are the main contributors. Peizun Liu is the main developer. 
 
 ## License
 The CUBA downloads on this site are available from [github](https://github.com/lpzun/cuba) under the [MIT license](https://github.com/lpzun/cuba/blob/master/LICENSE).
