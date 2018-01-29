@@ -29,3 +29,5 @@ Other Options:
  -h [--help]                help information
  -all [--all]               show all of above messages
 ```
+
+# Example
