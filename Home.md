@@ -6,7 +6,7 @@ CUBA (**C**ontext-**U**n**B**ounded **A**nalysis for Concurrent Software) is a t
 ### Source Code
 * Is here on [github](https://github.com/lpzun/cuba).
 
-**REMARK**: `master` is the official branch and all new contributions including bugfixes are added to `master` directly. A new branch `stable` that contains only stable commits is coming soon.
+**REMARK**: `master` is the official branch. All new contributions including bugfixes are added to `master` directly. Branch `develop` that contains non-stable but latest commits.
 
 Assuming you have downloaded [CUBA](https://github.com/lpzun/cuba), then 
 
