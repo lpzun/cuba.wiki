@@ -5,6 +5,7 @@ Or using the following command for help:
 
 >   /cuba -h [--help]
 
+Some related commands are explained as follows:
 
 ```shell
 Usage:                     Purpose:
