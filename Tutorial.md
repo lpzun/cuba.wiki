@@ -18,7 +18,6 @@ Problem Instance:
 Concurrent Mode:
  -s [--resource] arg        the type of resource-unbounded analysis (default = C):
                              'C': CBA or CUBA (context-(un)bounded analysis)
-                             'W': WBA or WUBA (write-(un)bounded analysis)
  -k [--res-bound] arg       resource bound, performing resource-unbounded analysis if specify nothing.
                             Per parameter -s, it has different meanings:
                              if -s = 'C', then k represents the context bound
