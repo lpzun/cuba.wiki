@@ -1,3 +1,11 @@
+ Run the tool with the following command:
+    <pre><code>./cuba -f [--input-file] arg  -i [--initial] arg -s C -x -all </code></pre>
+
+    Or using the following command for help:
+
+>   /cuba -h [--help]
+
+
 ```
 Usage:                     Purpose:
  ./cuba -h [--help]         show help message
