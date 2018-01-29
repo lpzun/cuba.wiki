@@ -6,7 +6,7 @@ Or using the following command for help:
 >   /cuba -h [--help]
 
 
-```
+```shell
 Usage:                     Purpose:
  ./cuba -h [--help]         show help message
 
