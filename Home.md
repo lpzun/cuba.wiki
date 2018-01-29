@@ -1,5 +1,5 @@
 ## Introduction
-CUBA (**C**ontext-**U**n**B**ounded **A**nalysis for Concurrent Software) is a tool that performs context-unbounded analysis for concurrent software.
+CUBA (**C**ontext-**U**n**B**ounded **A**nalysis for Concurrent Software) is a tool that performs context-unbounded analysis for concurrent programs.
 
 ## Get Started
 
