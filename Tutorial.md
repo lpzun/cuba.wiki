@@ -1,5 +1,5 @@
 Run the tool with the following command:
->   ./cuba -f [--input-file] arg  -i [--initial] arg -s C -x -all
+>   ./cuba -f [--input-file] arg  -i [--initial] arg -s C -all
 
 Or using the following command for help:
 
@@ -22,7 +22,6 @@ Concurrent Mode:
  -k [--res-bound] arg       resource bound, performing resource-unbounded analysis if specify nothing.
                             Per parameter -s, it has different meanings:
                              if -s = 'C', then k represents the context bound
-                             if -s = 'W', then k represents the write access bound
  -x [--explicit]            the explicit exploration assuming finite resource reachability
 
 Other Options:
