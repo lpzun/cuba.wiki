@@ -26,7 +26,5 @@ Concurrent Mode:
 
 Other Options:
  -h [--help]                help information
- -cmd [--cmd-line]          show the command line
  -all [--all]               show all of above messages
- -v [--version]             show version information and exit
 ```
